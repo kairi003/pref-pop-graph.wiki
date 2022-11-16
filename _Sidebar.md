@@ -1,3 +1,3 @@
-* [Home]
-** [Components]
-*** [Atoms]
+* [[Home]]
+** [[Home]]
+*** [[Home]]
