@@ -1,3 +1,5 @@
 * [[Home]]
-  * [[Home]]
-    * [[Home]]
+  * [[Components]]
+    * [[Atoms]]
+    * [[Molecules]]
+    * [[Organisms]]
