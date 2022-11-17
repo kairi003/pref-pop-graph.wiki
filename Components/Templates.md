@@ -5,7 +5,7 @@
 - チェックボックスリストとグラフを横に並べる
 
 ## レイアウトイメージ
-![PC表示レイアウトイメージ](wiki/images/pc_temp.svg)
+![PC表示レイアウトイメージ](images/pc_temp.svg)
 
 # SPTemplate
 - スマホ表示のテンプレートコンポーネント
@@ -15,4 +15,4 @@
 - 内容は中央寄せ
 
 ## レイアウトイメージ
-![スマホ表示レイアウトイメージ](wiki/images/sp_temp.svg)
+![スマホ表示レイアウトイメージ](images/sp_temp.svg)
