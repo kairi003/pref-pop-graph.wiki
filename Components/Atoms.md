@@ -2,6 +2,9 @@
 
 - `input[type="checkbox"]`のラッパー
 
+# FormLabel
+- `<label />`のラッパー
+
 # Contacts
 
 - 連絡先記載のためのコンポーネント
@@ -12,6 +15,9 @@
 - Copyright表示用コンポーネント
 - publishYear, auther が必要
 
+# DescriptionList
+- 詳細リスト`<dl />`のラッパー
+- `<dt />`と`<dd />`を2列のグリッドとして表示する
 # DescriptionItem
 
 - 詳細リスト`<dl />`のアイテムコンポーネント
@@ -19,21 +25,13 @@
 - タイトルは文字列、内容はchildrenを受け入れる
 - インデントなどのデフォルトスタイルは無効化され、inline-block要素になる
 
-# DescriptionList
-- 詳細リスト`<dl />`のラッパー
-- `<dt />`と`<dd />`を2列のグリッドとして表示する
-
-
-# FormLabel
-- `<label />`のラッパー
+# HeaderTitle
+- `<h1 />`にスタイルを適用したもの
+- Headerでタイトルを表示する用のコンポーネント
 
 # HeaderDescription
 - `<p />`にスタイルを適用したもの
 - Headerで説明を表示する用のコンポーネント
-
-# HeaderTitle
-- `<h1 />`にスタイルを適用したもの
-- Headerでタイトルを表示する用のコンポーネント
 
 # Link
 - `<a />`のラッパー

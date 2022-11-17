@@ -3,8 +3,8 @@
 ## usePrefecturePopulation
 ```ts
 usePrefecturePopulation() => {
-    prefPops: PrefecturePopulationData[],
-    prefCheckProps: PrefectureCheckListProps
+  prefPops: PrefecturePopulationData[],
+  prefCheckProps: PrefectureCheckListProps
 };
 ```
 
@@ -15,12 +15,12 @@ usePrefecturePopulation() => {
 ### prefPops `PrefecturePopulationData[]`
 ```ts
 {
-    prefName: string, // 都道府県名
-    prefCode: number, // 都道府県コード
-    popData: { // 人口データ
-        year: number,  // 年度
-        value: nuber  // 人口
-    }
+  prefName: string, // 都道府県名
+  prefCode: number, // 都道府県コード
+  popData: { // 人口データ
+    year: number,  // 年度
+    value: nuber  // 人口
+  }
 }
 ```
 
@@ -30,12 +30,12 @@ usePrefecturePopulation() => {
 ### prefCheckProps
 ```ts
 {
-    prefs: PrefectureData[], // 都道府県情報配列
-    checkedList: boolean[], // 選択状態配列
-    loadingList: boolean[], // ロード中配列
-    onChecked: (index: number) => void, // 選択ハンドラ
-    onUnChecked: (index: number) => void, // 選択解除ハンドラ
-    state: LoadingState // 都道府県情報ロード状態 'LOADING' | 'DONE' | 'ERROR'
+  prefs: PrefectureData[], // 都道府県情報配列
+  checkedList: boolean[], // 選択状態配列
+  loadingList: boolean[], // ロード中配列
+  onChecked: (index: number) => void, // 選択ハンドラ
+  onUnChecked: (index: number) => void, // 選択解除ハンドラ
+  state: LoadingState // 都道府県情報ロード状態 'LOADING' | 'DONE' | 'ERROR'
 }
 ```
 - 都道府県選択コンポーネント `PrefCheckList | PrefBlockList` のPropsをまとめたデータ型
