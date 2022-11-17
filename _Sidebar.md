@@ -1,13 +1,13 @@
 * [[Home]]
-* **Components**
-  * [[Atoms]]
-  * [[Molecules]]
-  * [[Organisms]]
-  * [[Templates]]
-  * [[Pages]]
-* **Hooks**
-  * [[PopulationChartHook]]
-  * [[PrefecturePopulationHook]]
-* **Utils**
-  * [[ResasClient]]
-  * [[HookUtils]]
+# Components
+* [[Atoms]]
+* [[Molecules]]
+* [[Organisms]]
+* [[Templates]]
+* [[Pages]]
+# Components
+* [[PopulationChartHook]]
+* [[PrefecturePopulationHook]]
+# Utils
+* [[ResasClient]]
+* [[HookUtils]]
