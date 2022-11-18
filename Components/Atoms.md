@@ -41,3 +41,6 @@
 - Linkのメール版
 - addressにメールアドレスを指定することで`'mailto:'`を付加したリンクになる
 
+# ResizeHandle
+- ResazableBlock用のリサイズハンドル
+- horizontal(右辺), vertical(底辺), both(右下隅)用の3種のスタイルがある

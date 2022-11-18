@@ -8,6 +8,7 @@
 ## Hooks
 * [[PopulationChartHook]]
 * [[PrefecturePopulationHook]]
+* [[ResizableBlockHook]]
 ## Utils
 * [[ResasClient]]
 * [[HookUtils]]

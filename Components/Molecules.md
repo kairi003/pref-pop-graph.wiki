@@ -12,3 +12,8 @@
   - disabledでなければカーソルはpointerになる
   - disabledなら背景をグレーアウトしてカーソルをwaitにする
 
+
+# ResazableBlock
+- リサイズ可能ブロック要素
+- リサイズ方向を horizontal, vertical, both から指定
+- リサイズ可能な方向にハンドルが付き、ドラッグでブロック全体をリサイズできる
