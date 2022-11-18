@@ -5,7 +5,7 @@
 * [[Organisms]]
 * [[Templates]]
 * [[Pages]]
-## Components
+## Hooks
 * [[PopulationChartHook]]
 * [[PrefecturePopulationHook]]
 ## Utils
